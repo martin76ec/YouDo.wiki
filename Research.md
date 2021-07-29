@@ -1,1 +1,1 @@
-**Research** is the main folder for user requirements, user experience, user-centered design, and every thing related with user needs.
+**Research** is the main page for user requirements, user experience, user-centered design, and every thing related with user needs.
