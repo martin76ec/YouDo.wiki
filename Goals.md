@@ -1,1 +1,2 @@
-.
+## Mission
+Organize world activities.
